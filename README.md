@@ -1,5 +1,3 @@
-# Hello
-
 ## Active project(s)
 
 | Project | Description | Related skills |
@@ -20,11 +18,6 @@
 
 ## Certifications
 [Google Cybersecurity professional's certificate](https://coursera.org/share/35957bff3ffaac4e279f6a73aac9f9b0)
-
-## About me
-I am a Graduate of Lancaster University with a 1st class Bsc with Hons in Computer Science looking to enter the cybersecurity industry as a security engineer, analyst, or pen-tester. The project "WiFi Camera" is currently being worked on to produce a publication, based on my original code produced during my dissertation. Note some projects mentioned are not available as repositories, since it is held in copyright by Lancaster University.
-
-
 
 <!--
 **LC2205/LC2205** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
