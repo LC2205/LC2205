@@ -4,6 +4,7 @@
 | ------- | ----------- | -------------- |
 | WiFi Camera | A Device which recieves, processes, and displays radio signals detected within the 2.4GHz frequency band where the IEEE 802.11 protocol (WiFi) operates, to detect the locations of wirelessly connected devices in an attempt to expedite the reconaissance phase of a security audit or investigation | Python, GNURadio, IoT, Embedded |
 
+The project "WiFi Camera" is currently being worked on to produce a publication, based on my original code produced during my dissertation. Note some projects mentioned are not available as repositories, since it is held in copyright by Lancaster University.
 ## Completed projects
 
 | Project | Description | Related skills |
