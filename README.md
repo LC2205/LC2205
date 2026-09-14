@@ -4,7 +4,7 @@
 
 | Project | Description | Related skills |
 | ------- | ----------- | -------------- |
-| [WiFi Camera](https://github.com/LC2205/WiFi-Camera-TYP) | A Device which recieves, processes, and displays radio signals detected within the 2.4GHz frequency band where the IEEE 802.11 protocol (WiFi) operates, to detect the locations of wirelessly connected devices in an attempt to expedite the reconaissance phase of a security audit or investigation | Python, GNURadio, IoT, BBC MicroBit |
+| WiFi Camera | A Device which recieves, processes, and displays radio signals detected within the 2.4GHz frequency band where the IEEE 802.11 protocol (WiFi) operates, to detect the locations of wirelessly connected devices in an attempt to expedite the reconaissance phase of a security audit or investigation | Python, GNURadio, IoT, Embedded |
 
 ## Completed projects
 
@@ -16,7 +16,7 @@
 [Google Cybersecurity professional's certificate](https://coursera.org/share/35957bff3ffaac4e279f6a73aac9f9b0)
 
 ## About me
-Current third year computer science student at lancaster university, looking to enter a career within cybersecurity with experience in red/blue teaming concepts, analysis of security within an organisation using frameworks, and a strong desire to explore interesting topics and be challenged by difficult situations a security professional may come across
+Graduate of Lancaster University with a 1st class Bsc with Hons in Computer Science, looking to enter the cybersecurity industry as a security engineer, analyst, or pen-tester. The project "WiFi Camera" is currently being worked on to produce a publication, based on my original code produced during my dissertation. For more in depth information on each project I have completed, view my [github.io](LC2205.github.io) page. Note some projects mentioned are not available as repositories, since it is held in copyright by Lancaster University.
 
 
 
